@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+.secureNoteBlock {
+    background: linear-gradient(135deg, #7b2ff7, #f107a3);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.secureNoteBlock:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(135deg, #9b4dff, #ff0080);
+}
+
+.noteTitle {
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #fff;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.noteId {
+    font-size: 1rem;
+    color: #ffffff;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.noteContent {
+    font-size: 1rem;
+    color: #ffffff;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.noteSensitivity {
+    font-size: 1rem;
+    color: #ffcc00;
+}

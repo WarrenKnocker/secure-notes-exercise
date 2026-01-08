@@ -1,0 +1,33 @@
+{
+  "name": "secure-notes",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest",
+    "build": "tsc",
+    "start": "tsc && node ./dist/backend/server.js",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@tanstack/react-query": "^5.90.16",
+    "@types/react": "^19.2.7",
+    "@types/typescript": "^0.4.29",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "fastify": "^5.6.2",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.16",
+    "zod": "^4.3.5"
+  }
+}
